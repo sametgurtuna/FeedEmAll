@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d88ce32d104433d44a72ac7a197be51a, type: 3}
+  m_Name: Rifle
+  m_EditorClassIdentifier: 
+  weaponName: Rifle
+  weaponType: 0
+  damage: 30
+  attackCooldown: 1.75
+  range: 10
+  projectileSpeed: 20
+  radius: 2
+  projectileCount: 1
+  spreadAngle: 0
+  weaponLevel: 1
+  projectilePrefab: {fileID: 8916997482152010184, guid: 7056d06c573ad2f4c99d76b7d581ec97, type: 3}
+  visualPrefab: {fileID: 7684166732667781801, guid: 5c98e7fd1baf43d4797972f9420ada49, type: 3}
